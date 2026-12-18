@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="105 117 840 840" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Top Wing Gradient -->
+    <linearGradient id="feedplane-top-wing" x1="262" y1="337" x2="918" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d95df6" />
+      <stop offset="20%" stop-color="#ea54fd" />
+      <stop offset="45%" stop-color="#f251f3" />
+      <stop offset="70%" stop-color="#fd53e0" />
+      <stop offset="88%" stop-color="#fd5bd3" />
+      <stop offset="100%" stop-color="#fd66cf" />
+    </linearGradient>
+
+    <!-- Bottom Stem & Crossbar Gradient -->
+    <linearGradient id="feedplane-bot-stem" x1="131" y1="833" x2="708" y2="498" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#559ef6" />
+      <stop offset="22%" stop-color="#648cfb" />
+      <stop offset="45%" stop-color="#8082fa" />
+      <stop offset="68%" stop-color="#a472f8" />
+      <stop offset="85%" stop-color="#b467fb" />
+      <stop offset="100%" stop-color="#be6bed" />
+    </linearGradient>
+
+    <filter id="feedplane-glow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="16" result="blur" />
+      <feComponentTransfer in="blur" result="blurTuned">
+        <feFuncA type="linear" slope="0.6" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="blurTuned" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#feedplane-glow)">
+    <!-- Top Wing -->
+    <path
+      d="M 425 241
+         L 918 241
+         C 912.7 306.4 855.7 370.7 788 378
+         L 380 380
+         C 334.6 383.1 296.1 402.6 262 433
+         C 259 338.8 331.4 249.7 425 241
+         Z"
+      fill="url(#feedplane-top-wing)"
+    />
+
+    <!-- Bottom Stem & Crossbar -->
+    <path
+      d="M 433 444
+         L 419 498
+         L 708 498
+         C 696.6 562.6 647.7 628.8 579 640
+         L 418 643
+         C 377.7 641.3 350.9 677.9 347 714
+         C 336.3 773.3 284.8 820.3 226 830
+         L 131 833
+         L 223 555
+         C 261.2 476.4 345.5 436.9 433 444
+         Z"
+      fill="url(#feedplane-bot-stem)"
+    />
+  </g>
+</svg>
